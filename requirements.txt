@@ -1,0 +1,6 @@
+tweepy
+textblob
+pandas
+numpy
+matplotlib
+datetime
